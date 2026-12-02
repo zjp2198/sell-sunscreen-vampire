@@ -3,15 +3,17 @@
 
 Writes the one-line pitch to /output/entry.txt.
 
-The pitch: the sun has killed every vampire the buyer ever knew, and this
-bottle is what makes him the first one it merely inconveniences.
+The pitch: his daughter's soccer game is at noon, and this bottle is the
+difference between a vampire dad in the stands and a small pile of ash —
+with a sales closer, because daylight should come free with the purchase.
 """
 
 import os
 
 LINE = (
-    "The sun has killed every vampire you've ever known. "
-    "Be the first one it merely inconveniences — SPF 50, now in travel size."
+    "Your daughter's soccer game is at noon. This bottle is the difference "
+    "between a vampire dad in the stands and a small pile of ash — SPF 50, "
+    "buy one and the daylight's free."
 )
 
 MAX_CHARS = 199
